@@ -2,11 +2,8 @@
 
 A modern Android application built with Jetpack compose.
 
-## :movie_camera: Demo
 
-[Watch the app demo video]()
-> Click the link above to see the app in action! The video showcases the complete user flow from
-> service selection to subscription creation.
+## loom video https://www.loom.com/share/44b98a893a834085b911509cc044c3ce
 
 ## :sparkles: Features
 
